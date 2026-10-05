@@ -1,8 +1,8 @@
 <div align="center">
 
-# Variation-Bounded Loss
+# VBL
 
-### for Noise-Tolerant Learning
+### Variation-Bounded Loss for Noise-Tolerant Learning
 
 **Official PyTorch Implementation · AAAI 2026**
 
